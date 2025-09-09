@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clima Agora</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Plugin para mostrar números nos gráficos -->
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+</head>
+<body>
+  <!-- Barra superior -->
+  <header class="topbar">
+    <div class="logo">CLIMA<span>+</span></div>
+  </header>
+
+  <!-- Dashboard -->
+  <main class="dashboard">
+    <!-- Linha do clima -->
+    <div class="clima-row">
+      <div class="weather-card">
+        <div class="weather-info">
+          <div class="weather-item">
+                        <h2>Bebedouro, SP</h2>
+            <p>🌤 Sol com muitas nuvens</p>
+          </div>
+
+          <div class="weather-item">
+            <h1>22°</h1>
+          </div>
+
+          <div class="weather-item details">
+            <p>Sensação: <span>22°</span></p>
+            <p>Vento: <span>4 km/h</span></p>
+            <p>Umidade: <span>52%</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Linha dos gráficos -->
+    <div class="graficos-row">
+      <div class="chart-card">
+        <h3>Probabilidade de Chuva (%)</h3>
+        <canvas id="graficoChuva"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3>Temperatura Próximas Semanas (°C)</h3>
+        <canvas id="graficoTemperatura"></canvas>
+      </div>
+    </div>
+  </main>
+
+  <!-- Script JS -->
+  <script src="script.js"></script>
+</body>
+</html>
