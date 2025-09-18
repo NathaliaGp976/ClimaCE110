@@ -14,7 +14,6 @@ new Chart(ctxChuva, {
     responsive: true,
     plugins: {
       legend: { display: false },
-      
       datalabels: {
         color: "black",
         anchor: "end",
